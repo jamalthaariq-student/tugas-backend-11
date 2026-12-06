@@ -1,0 +1,26 @@
+# Lingkungan Virtual Python (Virtual Environments)
+venv/
+.venv/
+env/
+ENV/
+
+# File Rahasia & Konfigurasi Lokal (Jangan pernah di-push ke GitHub!)
+.env
+.env.*
+!.env.example
+
+# Cache Bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Log Aplikasi Server
+logs/*.log
+*.log
+
+# Konfigurasi IDE & Sistem Operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
